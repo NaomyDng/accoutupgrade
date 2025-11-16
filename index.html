@@ -1,0 +1,310 @@
+<!-- build: v2 -->
+<!-- FR_MARKER_TEST -->
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <!-- Google tag (gtag.js) - un seul chargement, 2 configs -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GPLB967DYP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GPLB967DYP');
+    gtag('config', 'AW-17377754743');
+  </script>
+
+  <meta charset="utf-8"/>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Boekhoudkundige expertise in Brussel | Account-Bel</title>
+  <meta name="description" content="Account-Bel, erkend boekhoudkantoor in Brussel. Boekhouding, fiscaliteit, oprichting van ondernemingen en advies op maat." />
+  <meta name="keywords" content="boekhouding, fiscaliteit, Brussel, Account-Bel, boekhoudkantoor, btw, jaarrekening" />
+  <meta name="author" content="Account-Bel SRL" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://account-bel.be/nederlands/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Boekhoudkundige expertise in Brussel | Account-Bel" />
+  <meta property="og:description" content="Boekhouding, fiscale aangiften en oprichting van ondernemingen in Brussel. Deskundige en vertrouwelijke begeleiding." />
+  <meta property="og:image" content="https://account-bel.be/logo.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Logo Account-Bel" />
+  <meta property="og:url" content="https://account-bel.be/nederlands/"/>
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Boekhoudkundige expertise in Brussel | Account-Bel" />
+  <meta name="twitter:description" content="Uw cijfers, onze zorg. Persoonlijke boekhoudkundige begeleiding in Brussel." />
+  <meta name="twitter:image" content="https://account-bel.be/logo.png" />
+  <meta name="twitter:image:alt" content="Logo Account-Bel" />
+
+  <!-- CSS + hero préchargée -->
+  <link rel="stylesheet" href="/style.css?v=8"/>
+  <link rel="preload" href="/home.webp" as="image" type="image/webp" fetchpriority="high">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet"/>
+
+  <!-- Patch léger anti-CLS (garde ton rendu) -->
+  <style>
+    img { height: auto; display: block; }
+    .hero-image { width: 100%; object-fit: cover; }
+    .about-photo-wrapper img { width: 100%; aspect-ratio: 4/5; }
+    .service-box img { width: 100%; aspect-ratio: 4/3; }
+    .contact-image img { width: 100%; aspect-ratio: 4/3; }
+    .gallery-item img { width: 100%; aspect-ratio: 1/1; }
+    .logo-overlap { aspect-ratio: 1/1; }
+    footer.footer, .footer { color: #EDEDED; }
+    .footer a { color: #FFFFFF; text-decoration: underline; }
+  </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <!-- Dropdown langues mobile (si tu le gardes, il est stylé en CSS) -->
+  <div class="lang-dd" id="langDD">
+    <button class="lang-dd__btn"
+            type="button"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-controls="langList"
+            aria-label="Choisir la langue">
+      <span class="lang-dd__label">FR</span>
+      <svg class="lang-dd__chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <ul class="lang-dd__menu" id="langList" role="listbox" aria-labelledby="langList">
+      <li><a href="/"            data-lang="fr" lang="fr" hreflang="fr" role="option">FR</a></li>
+      <li><a href="/english/"    data-lang="en" lang="en" hreflang="en" role="option">EN</a></li>
+      <li><a href="/nederlands/" data-lang="nl" lang="nl" hreflang="nl" role="option">NL</a></li>
+      <li><a href="/greek/"      data-lang="el" lang="el" hreflang="el" role="option">GR</a></li>
+    </ul>
+  </div>
+
+  <ul class="nav-left">
+    <li><a href="#about">OVER ONS</a></li>
+    <li><a href="#services">DIENSTEN</a></li>
+    <li><a href="#blog">BLOG</a></li>
+    <li><a href="#galerie">GALERIJ</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+
+  <div class="logo-wrapper">
+    <a href="#accueil">
+      <img src="/logo.webp" alt="Logo" class="logo-overlap" decoding="async"/>
+    </a>
+  </div>
+
+  <!-- Switcher desktop (NL actif) -->
+  <div class="lang-switch" aria-label="Taalkeuze">
+    <a href="/">FR</a> |
+    <a href="/english/">EN</a> |
+    <a href="/nederlands/" aria-current="page">NL</a> |
+    <a href="/greek/">GR</a>
+  </div>
+
+  <div class="burger-menu" id="burger">☰</div>
+</nav>
+
+<main class="scroll-container">
+  <!-- HERO -->
+  <section class="hero" id="accueil">
+    <img src="/home.webp" alt="Home" class="hero-image" fetchpriority="high" decoding="async" />
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <h1>BOEKHOUDKUNDIGE EXPERTISE, HERUITGEVONDEN MET EISEN</h1>
+      <div class="cta-center">
+        <a href="#contact" class="rect-cta">Neem contact met ons op</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVER ONS -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <h2>OVER ACCOUNT-BEL<span class="belgian-flag-img title-flag"></span></h2>
+      <p><strong>Account-Bel<span class="belgian-flag-img"></span></strong> is een erkend boekhoudkantoor door het I.T.A.A., geregistreerd onder nummer 50.593.883 en opgericht in 2004 door <strong>Michaël SPANOUDIS</strong>.</p>
+      <p>Bij Account-Bel maken we geen loze beloften. Wij doen het werk serieus en nauwkeurig, met een aanpak gericht op luisteren en helderheid. Elke klant is een partner, elk dossier een verbintenis.</p>
+      <p>Ons team van experts met complementaire profielen beheert uw boekhouding met precisie, vertrouwelijkheid en efficiëntie.</p>
+      <p><strong>Onze missie:</strong> u helpen vooruitgaan met een gerust hart — heldere cijfers zorgen voor een heldere geest.</p>
+    </div>
+    <div class="about-photo-wrapper">
+      <img src="/admin.webp" alt="Michael Beheerder" loading="lazy" decoding="async" />
+      <div class="about-photo-overlay">Michael Beheerder</div>
+    </div>
+  </section>
+
+  <!-- DIENSTEN -->
+  <section class="services-section" id="services">
+    <h2 class="services-title">ONZE DIENSTEN</h2>
+    <div class="services-grid">
+      <div class="service-box"><img src="/comptabilite.webp" alt="" loading="lazy" decoding="async" /><h2>Algemene Boekhouding</h2><p>Volledige boekhouding, situatieanalyses en updates.</p></div>
+      <div class="service-box"><img src="/fiscalite.webp" alt="" loading="lazy" decoding="async" /><h2>Fiscale Aangiften</h2><p>Vennootschaps- en personenbelasting, btw-aangiften.</p></div>
+      <div class="service-box"><img src="/creation.webp" alt="" loading="lazy" decoding="async" /><h2>Oprichting van Ondernemingen</h2><p>Begeleiding van financieel plan tot notariële akte.</p></div>
+      <div class="service-box"><img src="/social.webp" alt="" loading="lazy" decoding="async" /><h2>Sociale Administratie</h2><p>Bevoorrechte toegang tot sociale partners.</p></div>
+      <div class="service-box"><img src="/conseil.webp" alt="" loading="lazy" decoding="async" /><h2>Beheeradvies</h2><p>Strategische begeleiding en dashboards.</p></div>
+      <div class="service-box"><img src="/bilan.webp" alt="" loading="lazy" decoding="async" /><h2>Voorbereiding van de Jaarrekening</h2><p>Tussentijdse of jaarlijkse balansen, interne audits.</p></div>
+      <div class="service-box"><img src="/juridique.webp" alt="" loading="lazy" decoding="async" /><h2>Juridische Bijstand</h2><p>Statuten, algemene vergaderingen en advies.</p></div>
+      <div class="service-box"><img src="/audit.webp" alt="" loading="lazy" decoding="async" /><h2>Premium Audit</h2><p>Grondige controle met gedetailleerd verslag.</p></div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog-section" id="blog">
+    <h2 class="blog-title">ONZE BLOG</h2>
+    <div class="blog-container">
+      <div class="blog-post">
+        <img src="/facturation.webp" alt="Elektronische facturatie" loading="lazy" decoding="async" />
+        <div class="blog-content">
+          <h2>Elektronische facturatie in België</h2>
+          <p class="blog-date">26 juni 2025</p>
+          <p>Vanaf 1 januari 2026 wordt elektronische facturatie verplicht in België. Bereid u tijdig voor en optimaliseer uw administratie.</p>
+          <p>Wij begeleiden u graag in dit proces.</p>
+          <p><a class="read-more" href="#contact">Contacteer ons voor hulp of vragen</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="page-section contact-section" id="contact">
+    <h1 class="contact-title">UW AANVRAAG, ONZE PRIORITEIT</h1>
+    <p class="contact-subtext">Stel ons uw vraag, wij antwoorden zo spoedig mogelijk.</p>
+    <div class="contact-container">
+      <div id="form-wrapper">
+        <form action="https://formspree.io/f/mdkzrqly" class="contact-form" id="contactForm" method="POST">
+          <input type="text" name="name" placeholder="Voornaam &amp; Naam *" required/>
+          <input type="email" name="email" placeholder="E-mail"/>
+          <input type="tel" name="phone" placeholder="Telefoonnummer"/>
+          <input type="text" name="subject" placeholder="Onderwerp *" required/>
+          <textarea name="message" rows="6" placeholder="Uw bericht *" required></textarea>
+          <p class="form-note">* Verplichte velden. Vul minstens e-mail of telefoonnummer in.</p>
+          <button type="submit">Verzenden</button>
+        </form>
+        <div class="envelope-animation" id="animationSuccess" style="display: none;">
+          <div class="envelope"></div>
+          <p class="success-text">Bedankt voor uw bericht.<br/>Wij nemen spoedig contact met u op.</p>
+        </div>
+      </div>
+      <div class="contact-image">
+        <img src="/contact.webp" alt="Professioneel kantoor" loading="lazy" decoding="async"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIJ -->
+  <section class="gallery-section" id="galerie">
+    <h2 class="gallery-title">GALERIJ</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="/galerie1.webp" alt="Foto 1" loading="lazy" decoding="async" /></div>
+      <div class="gallery-item"><img src="/galerie2.webp" alt="Foto 2" loading="lazy" decoding="async" /></div>
+      <div class="gallery-item"><img src="/galerie3.webp" alt="Foto 3" loading="lazy" decoding="async" /></div>
+      <div class="gallery-item"><img src="/galerie4.webp" alt="Foto 4" loading="lazy" decoding="async" /></div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2025 ACCOUNT-BEL<span class="belgian-flag-img"></span>. ALLE RECHTEN VOORBEHOUDEN.</p>
+    <div class="footer-langs">
+      <a href="/">FR</a> |
+      <a href="/english/">EN</a> |
+      <a href="/nederlands/" aria-current="page">NL</a> |
+      <a href="/greek/">GR</a> |
+      <a href="/nederlands/mentions.html">Wettelijke vermeldingen</a>
+    </div>
+    <div class="legal-footer">
+      <p><small>
+        Account-Bel SRL • BE 0869.701.901 • Avenue du Château 58 boîte 11, 1081 Koekelberg •
+        <a href="mailto:info@account-bel.be">Contact</a><br/>
+        Verantwoordelijke uitgever: Michael<br/>
+        Deze site gebruikt rechtenvrije illustraties voor commercieel gebruik. Persoonsgegevens worden strikt vertrouwelijk behandeld.
+      </small></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // Burger menu
+    const burger = document.getElementById('burger');
+    const navLeft = document.querySelector('.nav-left');
+    if (burger && navLeft) {
+      burger.addEventListener('click', () => navLeft.classList.toggle('show'));
+    }
+
+    // Conversion Google Ads uniquement quand le formulaire est soumis
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm && typeof gtag === 'function') {
+      contactForm.addEventListener('submit', function () {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17377754743/gK1PCOiF5IMbEPf8rd5A',
+          'value': 1.0,
+          'currency': 'EUR'
+        });
+      });
+    }
+
+    // Dropdown langues
+    (function(){
+      var dd   = document.getElementById('langDD');
+      if (!dd) return;
+      var btn  = dd.querySelector('.lang-dd__btn');
+      var menu = dd.querySelector('.lang-dd__menu');
+      var lab  = dd.querySelector('.lang-dd__label');
+
+      var p = (location.pathname || "").toLowerCase();
+      var current = "fr";
+      if (p.startsWith("/english/"))          current = "en";
+      else if (p.startsWith("/nederlands/"))  current = "nl";
+      else if (p.startsWith("/greek/") || p.startsWith("/el/")) current = "el";
+      dd.querySelectorAll('[data-lang]').forEach(function(a){
+        if (a.dataset.lang === current) a.setAttribute('aria-current', 'true');
+      });
+      lab.textContent = current.toUpperCase();
+
+      function closeMenu(){
+        dd.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+      function openMenu(){
+        dd.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+
+      btn.addEventListener('click', function(e){
+        e.preventDefault();
+        dd.classList.contains('is-open') ? closeMenu() : openMenu();
+      });
+
+      document.addEventListener('click', function(e){
+        if (!dd.contains(e.target)) closeMenu();
+      });
+
+      document.addEventListener('keydown', function(e){
+        if (e.key === 'Escape') closeMenu();
+      });
+
+      menu.addEventListener('click', function(e){
+        var a = e.target.closest('a[href]');
+        if (a) closeMenu();
+      });
+    })();
+  });
+</script>
+
+<!-- nocache global (à la racine du site) -->
+<script src="/nocache.js"></script>
+</body>
+</html>

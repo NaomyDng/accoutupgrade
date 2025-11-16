@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "name": "account-bel",
+  "trailingSlash": false,
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/fr/index.html"
+    },
+    {
+      "src": "/mentions.html",
+      "dest": "/fr/mentions.html"
+    },
+    {
+      "src": "/english/?",
+      "dest": "/english/index.html"
+    },
+    {
+      "src": "/english/mentions.html",
+      "dest": "/english/mentions.html"
+    },
+    {
+      "src": "/nederlands/?",
+      "dest": "/nederlands/index.html"
+    },
+    {
+      "src": "/nederlands/mentions.html",
+      "dest": "/nederlands/mentions.html"
+    },
+    {
+      "src": "/greek/?",
+      "dest": "/greek/index.html"
+    },
+    {
+      "src": "/greek/mentions.html",
+      "dest": "/greek/mentions.html"
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "/sitemap.xml"
+    },
+    {
+      "src": "/robots.txt",
+      "dest": "/robots.txt"
+    },
+    {
+      "src": "/favicon.ico",
+      "dest": "/favicon.ico"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.(css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(webp|png|jpg|jpeg|svg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
